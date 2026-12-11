@@ -3,53 +3,6 @@ import { SignalController } from "./signal.js";
 import { FireworksController } from "./fireworks.js";
 import { NotifyController } from "./notify.js";
 
-window.onerror = function (message, source, lineno, colno, error) {
-    function renderErr() {
-      var id = "winOnErrorBox";
-      var box = document.getElementById(id);
-      if (!box) {
-        box = document.createElement("div");
-        box.id = id;
-        box.style.cssText = [
-          "position:fixed",
-          "bottom:12px",
-          "left:12px",
-          "right:12px",
-          "z-index:2147483647",
-          "background:#450a0a",
-          "color:#ffe4e6",
-          "border:2px solid #fb7185",
-          "border-radius:12px",
-          "padding:12px",
-          "font-family:monospace",
-          "font-size:11px",
-          "white-space:pre-wrap",
-          "word-break:break-all",
-          "box-shadow:0 10px 30px rgba(0,0,0,0.7)"
-        ].join(";");
-        (document.body || document.documentElement).appendChild(box);
-      }
-      var stack = (error && error.stack) ? "\n" + error.stack : "";
-      box.textContent =
-        "window.onerror: " + message + "\n" +
-        (source || "") + ":" + (lineno || 0) + ":" + (colno || 0) +
-        stack;
-    }
-
-    if (document.body) {
-      renderErr();
-    } else {
-      window.addEventListener("DOMContentLoaded", renderErr, { once: true });
-    }
-    return false;
-  };
-
-  window.addEventListener("unhandledrejection", function (event) {
-    var reason = event.reason;
-    var detail = (reason && reason.stack) ? reason.stack : String(reason);
-    window.onerror("Unhandled Promise Rejection: " + detail, location.href, 0, 0, reason || null);
-  });
-
 const STORAGE_KEY = "signal_neutral_settings_v1";
 
 const DEFAULT_SETTINGS = {
