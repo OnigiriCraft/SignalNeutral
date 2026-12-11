@@ -390,7 +390,7 @@ function bindEvents() {
         `信号機設定: ${JSON.stringify(settings.signal)}`,
         `外観設定: theme=${settings.appearance.theme}, font=${settings.appearance.font}, wpfUi=${settings.appearance.wpfUi}, jumboUi=${settings.appearance.jumboUi}`,
         `詳細・再現手順:`
-      ].join("\n");
+      ].join(String.fromCharCode(10));
       document.getElementById("reportOutputLabel").textContent = `報告レポート内容（${kind}）`;
       document.getElementById("reportOutputText").value = template;
     });
