@@ -1,0 +1,49 @@
+:root {
+  --app-font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Meiryo", sans-serif;
+  --wco-left: 0px;
+  --wco-right: 0px;
+  --wco-height: 56px;
+}
+
+body {
+  font-family: var(--app-font);
+}
+
+.font-preset-system {
+  --app-font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Meiryo", sans-serif;
+}
+
+.font-preset-aerial {
+  --app-font: "Aerial", "Arial", "Hiragino Sans", "Meiryo", sans-serif;
+}
+
+.font-preset-train {
+  --app-font: "Train One", system-ui, sans-serif;
+}
+
+.wco-titlebar {
+  min-height: max(56px, var(--wco-height));
+  padding-left: calc(1rem + var(--wco-left));
+  padding-right: calc(1rem + var(--wco-right));
+  app-region: drag;
+  -webkit-app-region: drag;
+}
+
+.wco-no-drag {
+  app-region: no-drag;
+  -webkit-app-region: no-drag;
+}
+
+.ui-wpf .wpf-surface {
+  border-radius: 2px !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 8px 24px rgba(0, 0, 0, 0.45) !important;
+}
+
+.ui-jumbo .jumbo-scale {
+  font-size: clamp(2.25rem, 6.5vw, 4rem) !important;
+}
+
+.ui-modern .modern-card {
+  backdrop-filter: blur(18px);
+  border-width: 1px;
+}
