@@ -127,26 +127,31 @@
       </div>
       <p id="signalDetailText" class="text-xs text-slate-400 mb-5 leading-relaxed">信号状態を取得中...</p>
 
-      <div class="flex flex-col items-center justify-center gap-5 py-4 px-3 rounded-2xl bg-slate-950/70 border border-white/10">
-        <div id="vehSignalMount" class="flex items-center justify-center"></div>
+  <!-- 車両用信号機のマウント -->
+  <div id="vehSignalMount" class="flex items-center justify-center"></div>
 
-        <div id="pedSignalBox" class="flex flex-col items-center gap-2 py-1">
-  <!-- 上：赤（立ち止まれ・ピクトグラム単体） -->
-  <span id="pedRedLamp" class="inline-flex items-center justify-center transition-all duration-150">
-    <svg viewBox="0 0 24 24" class="w-8 h-8 fill-current text-rose-400/35" aria-hidden="true">
-      <circle cx="12" cy="4.2" r="2.1" />
-      <path d="M8.2 7.2h7.6l1.4 6.2-1.8.4-1-4.5v5.7l.8 7h-2l-.6-5.6h-1l-.6 5.6h-2l.8-7V9.3l-1 4.5-1.8-.4z" />
-    </svg>
-  </span>
+  <!-- 歩行者用信号機（縦型・ピクトグラム単体） -->
+  <div id="pedSignalMount" class="flex flex-col items-center gap-1.5 pt-2 border-t border-white/10 w-full">
+    <span class="text-[11px] font-semibold text-slate-400">歩行者用信号</span>
+    <div id="pedSignalBox" class="flex flex-col items-center gap-2 py-1">
+      <!-- 上：赤（立ち止まれ・ピクトグラム単体） -->
+      <span id="pedRedLamp" class="inline-flex items-center justify-center transition-all duration-150">
+        <svg viewBox="0 0 24 24" class="w-8 h-8 fill-current text-rose-400/35" aria-hidden="true">
+          <circle cx="12" cy="4.2" r="2.1" />
+          <path d="M8.2 7.2h7.6l1.4 6.2-1.8.4-1-4.5v5.7l.8 7h-2l-.6-5.6h-1l-.6 5.6h-2l.8-7V9.3l-1 4.5-1.8-.4z" />
+        </svg>
+      </span>
 
-  <!-- 下：青/緑（進め・ピクトグラム単体） -->
-  <span id="pedGreenLamp" class="inline-flex items-center justify-center transition-all duration-150">
-    <svg viewBox="0 0 24 24" class="w-8 h-8 fill-current text-emerald-400/35" aria-hidden="true">
-      <circle cx="13.2" cy="4.3" r="2.1" />
-      <path d="M11.6 7.5l3.2 2.4 2.7 1.8-.9 1.6-2.5-1.6-1.2-.8-.7 3.8 2.8 3.2-1.4 1.3-2.9-3.4.5-2.6-2.8 4.4-1.7-1 3.3-5.2-2.4-1.3.9-1.6z" />
-    </svg>
-  </span>
-</div>
+      <!-- 下：青/緑（進め・ピクトグラム単体） -->
+      <span id="pedGreenLamp" class="inline-flex items-center justify-center transition-all duration-150">
+        <svg viewBox="0 0 24 24" class="w-8 h-8 fill-current text-emerald-400/35" aria-hidden="true">
+          <circle cx="13.2" cy="4.3" r="2.1" />
+          <path d="M11.6 7.5l3.2 2.4 2.7 1.8-.9 1.6-2.5-1.6-1.2-.8-.7 3.8 2.8 3.2-1.4 1.3-2.9-3.4.5-2.6-2.8 4.4-1.7-1 3.3-5.2-2.4-1.3.9-1.6z" />
+        </svg>
+      </span>
+    </div>
+  </div>
+
       </div>
 
       <div class="mt-4 grid grid-cols-2 gap-2 text-xs text-slate-400">
