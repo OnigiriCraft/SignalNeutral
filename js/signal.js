@@ -193,14 +193,14 @@ export class SignalController {
     if (isSplit) {
       mount.innerHTML = `
         <div class="flex ${flexDir} items-center gap-2.5">
-          <div class="rounded-2xl bg-zinc-900 border-2 border-zinc-700 ${housingPadding} shadow-md">
-            ${makeLampHtml("red", isRedOn, false)}
+        　<div class="rounded-2xl bg-zinc-900 border-2 border-zinc-700 ${housingPadding} shadow-md">
+            ${makeLampHtml("green", isGreenOn, false)}
           </div>
           <div class="rounded-2xl bg-zinc-900 border-2 border-zinc-700 ${housingPadding} shadow-md">
             ${makeLampHtml("yellow", isYellowSolidOn, isYellowBlinkPhase)}
           </div>
           <div class="rounded-2xl bg-zinc-900 border-2 border-zinc-700 ${housingPadding} shadow-md">
-            ${makeLampHtml("green", isGreenOn, false)}
+            ${makeLampHtml("red", isRedOn, false)}
           </div>
         </div>
       `;
